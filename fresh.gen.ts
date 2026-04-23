@@ -4,17 +4,29 @@
 
 import * as $_404 from "./routes/_404.tsx";
 import * as $_app from "./routes/_app.tsx";
+import * as $categorias from "./routes/categorias.tsx";
 import * as $index from "./routes/index.tsx";
-
+import * as $mesa from "./routes/mesa.tsx";
+import * as $setup from "./routes/setup.tsx";
+import * as $CategorySelector from "./islands/CategorySelector.tsx";
+import * as $GameBoard from "./islands/GameBoard.tsx";
+import * as $PlayerSetup from "./islands/PlayerSetup.tsx";
 import type { Manifest } from "$fresh/server.ts";
 
 const manifest = {
   routes: {
     "./routes/_404.tsx": $_404,
     "./routes/_app.tsx": $_app,
+    "./routes/categorias.tsx": $categorias,
     "./routes/index.tsx": $index,
+    "./routes/mesa.tsx": $mesa,
+    "./routes/setup.tsx": $setup,
   },
-  islands: {},
+  islands: {
+    "./islands/CategorySelector.tsx": $CategorySelector,
+    "./islands/GameBoard.tsx": $GameBoard,
+    "./islands/PlayerSetup.tsx": $PlayerSetup,
+  },
   baseUrl: import.meta.url,
 } satisfies Manifest;
 

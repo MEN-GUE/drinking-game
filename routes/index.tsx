@@ -13,11 +13,13 @@ export default function Home() {
           </p>
         </div>
 
-        {/* Botones de Acción (Mínimo 48px de alto para UX en fiestas) */}
+        {/* Botones de Acción */}
         <div class="flex flex-col gap-4 mt-12">
-          <button class="w-full bg-neon hover:bg-neon-glow text-white font-bold py-4 px-8 rounded-xl shadow-neon transition-all duration-300 transform hover:scale-105 active:scale-95">
-            NUEVA PARTIDA
-          </button>
+          <a href="/setup" class="block w-full">
+            <button class="w-full bg-neon hover:bg-neon-glow text-white font-bold py-4 px-8 rounded-xl shadow-neon transition-all duration-300 transform hover:scale-105 active:scale-95">
+              NUEVA PARTIDA
+            </button>
+          </a>
           
           <button class="w-full bg-surface hover:bg-gray-800 border border-gray-700 text-white font-bold py-4 px-8 rounded-xl transition-all duration-300">
             REANUDAR PARTIDA
